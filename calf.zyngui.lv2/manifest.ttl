@@ -1,0 +1,359 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<http://calf.sourceforge.net/plugins/Analyzer> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_analyzer> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_analyzer>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_analyzer.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_analyzer.html> .
+
+<http://calf.sourceforge.net/plugins/BassEnhancer> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_bass_enhancer> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_bass_enhancer>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_bass_enhancer.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_bass_enhancer.html> .
+
+<http://calf.sourceforge.net/plugins/CompensationDelay> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_compensation_delay> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_compensation_delay>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_compensation_delay.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_compensation_delay.html> .
+
+<http://calf.sourceforge.net/plugins/Compressor> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_compressor> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_compressor>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_compressor.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_compressor.html> .
+
+<http://calf.sourceforge.net/plugins/Crusher> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_crusher> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_crusher>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_crusher.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_crusher.html> .
+
+<http://calf.sourceforge.net/plugins/Deesser> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_deesser> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_deesser>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_deesser.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_deesser.html> .
+
+<http://calf.sourceforge.net/plugins/Emphasis> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_emphasis> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_emphasis>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_emphasis.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_emphasis.html> .
+
+<http://calf.sourceforge.net/plugins/EnvelopeFilter> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_envelope_filter> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_envelope_filter>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_envelope_filter.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_envelope_filter.html> .
+
+<http://calf.sourceforge.net/plugins/Equalizer12Band> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_equalizer12_band> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_equalizer12_band>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_equalizer12_band.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_equalizer12_band.html> .
+
+<http://calf.sourceforge.net/plugins/Equalizer30Band> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_equalizer30_band> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_equalizer30_band>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_equalizer30_band.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_equalizer30_band.html> .
+
+<http://calf.sourceforge.net/plugins/Equalizer5Band> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_equalizer5_band> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_equalizer5_band>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_equalizer5_band.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_equalizer5_band.html> .
+
+<http://calf.sourceforge.net/plugins/Equalizer8Band> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_equalizer8_band> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_equalizer8_band>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_equalizer8_band.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_equalizer8_band.html> .
+
+<http://calf.sourceforge.net/plugins/Exciter> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_exciter> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_exciter>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_exciter.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_exciter.html> .
+
+<http://calf.sourceforge.net/plugins/Filter> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_filter> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_filter>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_filter.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_filter.html> .
+
+<http://calf.sourceforge.net/plugins/Filterclavier> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_filterclavier> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_filterclavier>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_filterclavier.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_filterclavier.html> .
+
+<http://calf.sourceforge.net/plugins/Flanger> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_flanger> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_flanger>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_flanger.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_flanger.html> .
+
+<http://calf.sourceforge.net/plugins/Fluidsynth> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_fluidsynth> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_fluidsynth>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_fluidsynth.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_fluidsynth.html> .
+
+<http://calf.sourceforge.net/plugins/Gate> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_gate> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_gate>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_gate.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_gate.html> .
+
+<http://calf.sourceforge.net/plugins/HaasEnhancer> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_haas_enhancer> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_haas_enhancer>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_haas_enhancer.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_haas_enhancer.html> .
+
+<http://calf.sourceforge.net/plugins/Limiter> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_limiter> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_limiter>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_limiter.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_limiter.html> .
+
+<http://calf.sourceforge.net/plugins/MonoCompressor> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_mono_compressor> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_mono_compressor>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_mono_compressor.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_mono_compressor.html> .
+
+<http://calf.sourceforge.net/plugins/MonoInput> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_mono_input> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_mono_input>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_mono_input.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_mono_input.html> .
+
+<http://calf.sourceforge.net/plugins/Monosynth> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_monosynth> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_monosynth>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_monosynth.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_monosynth.html> .
+
+<http://calf.sourceforge.net/plugins/MultiChorus> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_multi_chorus> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_multi_chorus>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_multi_chorus.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_multi_chorus.html> .
+
+<http://calf.sourceforge.net/plugins/MultiSpread> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_multi_spread> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_multi_spread>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_multi_spread.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_multi_spread.html> .
+
+<http://calf.sourceforge.net/plugins/MultibandCompressor> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_multiband_compressor> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_multiband_compressor>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_multiband_compressor.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_multiband_compressor.html> .
+
+<http://calf.sourceforge.net/plugins/MultibandEnhancer> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_multiband_enhancer> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_multiband_enhancer>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_multiband_enhancer.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_multiband_enhancer.html> .
+
+<http://calf.sourceforge.net/plugins/MultibandGate> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_multiband_gate> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_multiband_gate>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_multiband_gate.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_multiband_gate.html> .
+
+<http://calf.sourceforge.net/plugins/MultibandLimiter> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_multiband_limiter> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_multiband_limiter>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_multiband_limiter.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_multiband_limiter.html> .
+
+<http://calf.sourceforge.net/plugins/Organ> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_organ> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_organ>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_organ.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_organ.html> .
+
+<http://calf.sourceforge.net/plugins/Phaser> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_phaser> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_phaser>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_phaser.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_phaser.html> .
+
+<http://calf.sourceforge.net/plugins/Pitch> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_pitch> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_pitch>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_pitch.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_pitch.html> .
+
+<http://calf.sourceforge.net/plugins/Pulsator> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_pulsator> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_pulsator>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_pulsator.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_pulsator.html> .
+
+<http://calf.sourceforge.net/plugins/Reverb> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_reverb> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_reverb>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_reverb.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_reverb.html> .
+
+<http://calf.sourceforge.net/plugins/ReverseDelay> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_reverse_delay> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_reverse_delay>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_reverse_delay.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_reverse_delay.html> .
+
+<http://calf.sourceforge.net/plugins/RingModulator> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_ring_modulator> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_ring_modulator>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_ring_modulator.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_ring_modulator.html> .
+
+<http://calf.sourceforge.net/plugins/RotarySpeaker> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_rotary_speaker> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_rotary_speaker>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_rotary_speaker.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_rotary_speaker.html> .
+
+<http://calf.sourceforge.net/plugins/Saturator> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_saturator> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_saturator>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_saturator.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_saturator.html> .
+
+<http://calf.sourceforge.net/plugins/SidechainCompressor> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_sidechain_compressor> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_sidechain_compressor>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_sidechain_compressor.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_sidechain_compressor.html> .
+
+<http://calf.sourceforge.net/plugins/SidechainGate> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_sidechain_gate> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_sidechain_gate>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_sidechain_gate.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_sidechain_gate.html> .
+
+<http://calf.sourceforge.net/plugins/SidechainLimiter> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_sidechain_limiter> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_sidechain_limiter>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_sidechain_limiter.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_sidechain_limiter.html> .
+
+<http://calf.sourceforge.net/plugins/StereoTools> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_stereo_tools> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_stereo_tools>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_stereo_tools.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_stereo_tools.html> .
+
+<http://calf.sourceforge.net/plugins/TapeSimulator> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_tape_simulator> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_tape_simulator>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_tape_simulator.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_tape_simulator.html> .
+
+<http://calf.sourceforge.net/plugins/TransientDesigner> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_transient_designer> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_transient_designer>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_transient_designer.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_transient_designer.html> .
+
+<http://calf.sourceforge.net/plugins/VintageDelay> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_vintage_delay> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_vintage_delay>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_vintage_delay.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_vintage_delay.html> .
+
+<http://calf.sourceforge.net/plugins/Vinyl> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_vinyl> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_vinyl>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_vinyl.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_vinyl.html> .
+
+<http://calf.sourceforge.net/plugins/Vocoder> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_vocoder> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_vocoder>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_vocoder.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_vocoder.html> .
+
+<http://calf.sourceforge.net/plugins/Wavetable> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_wavetable> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_wavetable>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_wavetable.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_wavetable.html> .
+
+<http://calf.sourceforge.net/plugins/XOver2Band> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_x_over2_band> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_x_over2_band>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_x_over2_band.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_x_over2_band.html> .
+
+<http://calf.sourceforge.net/plugins/XOver3Band> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_x_over3_band> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_x_over3_band>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_x_over3_band.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_x_over3_band.html> .
+
+<http://calf.sourceforge.net/plugins/XOver4Band> ui:ui <http://zynthian.org/plugins/zyngui/user/calf#calf_x_over4_band> .
+<http://zynthian.org/plugins/zyngui/user/calf#calf_x_over4_band>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_calf_x_over4_band.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_calf_x_over4_band.html> .
